@@ -6,6 +6,7 @@
 .env
 accounts.json
 accounts_elus.json
+server-elus.js
 
 # IDE et outils de dev
 .claude/
