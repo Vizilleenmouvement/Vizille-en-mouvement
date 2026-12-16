@@ -283,7 +283,7 @@
     "id": 1771088669812,
     "prenom": "Ahmed",
     "nom": "MENDESS",
-    "role": "Conseillé délégué",
+    "role": "Conseiller délégué",
     "delegation": "Accompagnement sports et jeunesse",
     "bio": "",
     "pedigree": "",
@@ -360,8 +360,8 @@
     "nouveau": false,
     "photo": "images/meriem-el-kebir.jpg",
     "video": null,
-    "actif": true,
-    "elu": true
+    "actif": false,
+    "elu": false
   },
   {
     "id": 1770569050769,
@@ -644,7 +644,7 @@
     "prenom": "Maryline",
     "nom": "Desnoulet",
     "ordre": 27,
-    "elu": false,
+    "elu": true,
     "photoPosition": "center 30%",
     "role": "",
     "delegation": "",
