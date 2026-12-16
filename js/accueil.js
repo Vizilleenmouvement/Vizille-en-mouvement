@@ -64,4 +64,11 @@
 
   VZ.carburants($('#carburants')); VZ.bus($('#bus'), $('#arret')); $('#circulation').addEventListener('click', VZ.circulation);
   setTimeout(demande, 600); setTimeout(demande, 1800);
+
+  /* ---------- arrivée par un lien direct (#section-carburants…) : la rubrique visée reste en place pendant que les textes se chargent ---------- */
+  (function () {
+    var c = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))), fin = Date.now() + 5000, libre = false; if (!c) return;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (e) { window.addEventListener(e, function () { libre = true; }, { passive: true, once: true }); });
+    (function pas() { if (libre || Date.now() > fin) return; var y = c.getBoundingClientRect().top; if (Math.abs(y - 72) > 3) window.scrollTo({ top: y + window.scrollY - 72, behavior: 'instant' }); setTimeout(pas, 120); })();
+  })();
 })();
